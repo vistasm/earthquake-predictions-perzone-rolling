@@ -1,0 +1,1384 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-04T06:34:29Z",
+    "scope": "viable_zones_aggregated",
+    "model_version": "V200_PerZone_Rolling",
+    "threshold_mode": "per_zone_calibrated",
+    "windows": [
+      7,
+      30,
+      90
+    ],
+    "tiers": [
+      "T1_micro",
+      "T2_felt",
+      "T3_minor",
+      "T4_damage"
+    ],
+    "budgets": [
+      "0.5pct",
+      "1.0pct",
+      "2.0pct",
+      "5.0pct",
+      "10.0pct"
+    ],
+    "n_zones": 560,
+    "date_range": {
+      "start": "2026-02-20",
+      "end": "2026-12-01"
+    },
+    "calibration_stats": {
+      "T1_micro": {
+        "zones_calibrated": 0,
+        "zones_fallback": 0
+      },
+      "T2_felt": {
+        "zones_calibrated": 0,
+        "zones_fallback": 0
+      },
+      "T3_minor": {
+        "zones_calibrated": 0,
+        "zones_fallback": 0
+      },
+      "T4_damage": {
+        "zones_calibrated": 0,
+        "zones_fallback": 0
+      }
+    },
+    "n_viable_zones": 560
+  },
+  "summary": {
+    "T1_micro": {
+      "best_budget": "10.0pct",
+      "precision": 0.1419,
+      "recall": 0.1518,
+      "f1_score": 0.1467,
+      "lift": 1.64,
+      "alert_rate": 0.0926,
+      "n_predictions_30d": 15680,
+      "n_events_30d": 1357
+    },
+    "T2_felt": {
+      "best_budget": "10.0pct",
+      "precision": 0.0429,
+      "recall": 0.09,
+      "f1_score": 0.0581,
+      "lift": 1.14,
+      "alert_rate": 0.0788,
+      "n_predictions_30d": 15680,
+      "n_events_30d": 589
+    },
+    "T3_minor": {
+      "best_budget": "5.0pct",
+      "precision": 0.011,
+      "recall": 0.1031,
+      "f1_score": 0.0198,
+      "lift": 1.71,
+      "alert_rate": 0.0603,
+      "n_predictions_30d": 15120,
+      "n_events_30d": 97
+    },
+    "T4_damage": {
+      "best_budget": "5.0pct",
+      "precision": 0.0068,
+      "recall": 0.1818,
+      "f1_score": 0.0132,
+      "lift": 3.13,
+      "alert_rate": 0.058,
+      "n_predictions_30d": 15120,
+      "n_events_30d": 33
+    }
+  },
+  "performance": {
+    "7d": {
+      "T1_micro": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 21,
+            "false_alarms": 158,
+            "misses": 223,
+            "true_negatives": 2398
+          },
+          "metrics": {
+            "precision": 0.1173,
+            "recall": 0.0861,
+            "f1_score": 0.0993,
+            "far": 0.0618,
+            "lift": 1.35,
+            "alert_rate": 0.0639
+          },
+          "totals": {
+            "n_predictions": 2800,
+            "n_events": 244,
+            "base_rate": 0.0871
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 21,
+            "false_alarms": 162,
+            "misses": 223,
+            "true_negatives": 2394
+          },
+          "metrics": {
+            "precision": 0.1148,
+            "recall": 0.0861,
+            "f1_score": 0.0984,
+            "far": 0.0634,
+            "lift": 1.32,
+            "alert_rate": 0.0654
+          },
+          "totals": {
+            "n_predictions": 2800,
+            "n_events": 244,
+            "base_rate": 0.0871
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 22,
+            "false_alarms": 175,
+            "misses": 222,
+            "true_negatives": 2381
+          },
+          "metrics": {
+            "precision": 0.1117,
+            "recall": 0.0902,
+            "f1_score": 0.0998,
+            "far": 0.0685,
+            "lift": 1.28,
+            "alert_rate": 0.0704
+          },
+          "totals": {
+            "n_predictions": 2800,
+            "n_events": 244,
+            "base_rate": 0.0871
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 27,
+            "false_alarms": 207,
+            "misses": 217,
+            "true_negatives": 2349
+          },
+          "metrics": {
+            "precision": 0.1154,
+            "recall": 0.1107,
+            "f1_score": 0.113,
+            "far": 0.081,
+            "lift": 1.32,
+            "alert_rate": 0.0836
+          },
+          "totals": {
+            "n_predictions": 2800,
+            "n_events": 244,
+            "base_rate": 0.0871
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 32,
+            "false_alarms": 246,
+            "misses": 212,
+            "true_negatives": 2310
+          },
+          "metrics": {
+            "precision": 0.1151,
+            "recall": 0.1311,
+            "f1_score": 0.1226,
+            "far": 0.0962,
+            "lift": 1.32,
+            "alert_rate": 0.0993
+          },
+          "totals": {
+            "n_predictions": 2800,
+            "n_events": 244,
+            "base_rate": 0.0871
+          }
+        }
+      },
+      "T2_felt": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 4,
+            "false_alarms": 169,
+            "misses": 112,
+            "true_negatives": 2515
+          },
+          "metrics": {
+            "precision": 0.0231,
+            "recall": 0.0345,
+            "f1_score": 0.0277,
+            "far": 0.063,
+            "lift": 0.56,
+            "alert_rate": 0.0618
+          },
+          "totals": {
+            "n_predictions": 2800,
+            "n_events": 116,
+            "base_rate": 0.0414
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 4,
+            "false_alarms": 172,
+            "misses": 112,
+            "true_negatives": 2512
+          },
+          "metrics": {
+            "precision": 0.0227,
+            "recall": 0.0345,
+            "f1_score": 0.0274,
+            "far": 0.0641,
+            "lift": 0.55,
+            "alert_rate": 0.0629
+          },
+          "totals": {
+            "n_predictions": 2800,
+            "n_events": 116,
+            "base_rate": 0.0414
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 4,
+            "false_alarms": 185,
+            "misses": 112,
+            "true_negatives": 2499
+          },
+          "metrics": {
+            "precision": 0.0212,
+            "recall": 0.0345,
+            "f1_score": 0.0262,
+            "far": 0.0689,
+            "lift": 0.51,
+            "alert_rate": 0.0675
+          },
+          "totals": {
+            "n_predictions": 2800,
+            "n_events": 116,
+            "base_rate": 0.0414
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 5,
+            "false_alarms": 227,
+            "misses": 111,
+            "true_negatives": 2457
+          },
+          "metrics": {
+            "precision": 0.0216,
+            "recall": 0.0431,
+            "f1_score": 0.0287,
+            "far": 0.0846,
+            "lift": 0.52,
+            "alert_rate": 0.0829
+          },
+          "totals": {
+            "n_predictions": 2800,
+            "n_events": 116,
+            "base_rate": 0.0414
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 5,
+            "false_alarms": 286,
+            "misses": 111,
+            "true_negatives": 2398
+          },
+          "metrics": {
+            "precision": 0.0172,
+            "recall": 0.0431,
+            "f1_score": 0.0246,
+            "far": 0.1066,
+            "lift": 0.41,
+            "alert_rate": 0.1039
+          },
+          "totals": {
+            "n_predictions": 2800,
+            "n_events": 116,
+            "base_rate": 0.0414
+          }
+        }
+      },
+      "T3_minor": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 0,
+            "false_alarms": 139,
+            "misses": 10,
+            "true_negatives": 2091
+          },
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "far": 0.0623,
+            "lift": 0.0,
+            "alert_rate": 0.0621
+          },
+          "totals": {
+            "n_predictions": 2240,
+            "n_events": 10,
+            "base_rate": 0.0045
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 0,
+            "false_alarms": 143,
+            "misses": 10,
+            "true_negatives": 2087
+          },
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "far": 0.0641,
+            "lift": 0.0,
+            "alert_rate": 0.0638
+          },
+          "totals": {
+            "n_predictions": 2240,
+            "n_events": 10,
+            "base_rate": 0.0045
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 0,
+            "false_alarms": 150,
+            "misses": 10,
+            "true_negatives": 2080
+          },
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "far": 0.0673,
+            "lift": 0.0,
+            "alert_rate": 0.067
+          },
+          "totals": {
+            "n_predictions": 2240,
+            "n_events": 10,
+            "base_rate": 0.0045
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 0,
+            "false_alarms": 173,
+            "misses": 10,
+            "true_negatives": 2057
+          },
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "far": 0.0776,
+            "lift": 0.0,
+            "alert_rate": 0.0772
+          },
+          "totals": {
+            "n_predictions": 2240,
+            "n_events": 10,
+            "base_rate": 0.0045
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 0,
+            "false_alarms": 216,
+            "misses": 10,
+            "true_negatives": 2014
+          },
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "far": 0.0969,
+            "lift": 0.0,
+            "alert_rate": 0.0964
+          },
+          "totals": {
+            "n_predictions": 2240,
+            "n_events": 10,
+            "base_rate": 0.0045
+          }
+        }
+      },
+      "T4_damage": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 0,
+            "false_alarms": 121,
+            "misses": 7,
+            "true_negatives": 2112
+          },
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "far": 0.0542,
+            "lift": 0.0,
+            "alert_rate": 0.054
+          },
+          "totals": {
+            "n_predictions": 2240,
+            "n_events": 7,
+            "base_rate": 0.0031
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 0,
+            "false_alarms": 126,
+            "misses": 7,
+            "true_negatives": 2107
+          },
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "far": 0.0564,
+            "lift": 0.0,
+            "alert_rate": 0.0563
+          },
+          "totals": {
+            "n_predictions": 2240,
+            "n_events": 7,
+            "base_rate": 0.0031
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 0,
+            "false_alarms": 142,
+            "misses": 7,
+            "true_negatives": 2091
+          },
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "far": 0.0636,
+            "lift": 0.0,
+            "alert_rate": 0.0634
+          },
+          "totals": {
+            "n_predictions": 2240,
+            "n_events": 7,
+            "base_rate": 0.0031
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 0,
+            "false_alarms": 166,
+            "misses": 7,
+            "true_negatives": 2067
+          },
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "far": 0.0743,
+            "lift": 0.0,
+            "alert_rate": 0.0741
+          },
+          "totals": {
+            "n_predictions": 2240,
+            "n_events": 7,
+            "base_rate": 0.0031
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 0,
+            "false_alarms": 197,
+            "misses": 7,
+            "true_negatives": 2036
+          },
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "far": 0.0882,
+            "lift": 0.0,
+            "alert_rate": 0.0879
+          },
+          "totals": {
+            "n_predictions": 2240,
+            "n_events": 7,
+            "base_rate": 0.0031
+          }
+        }
+      }
+    },
+    "30d": {
+      "T1_micro": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 97,
+            "false_alarms": 769,
+            "misses": 1260,
+            "true_negatives": 13554
+          },
+          "metrics": {
+            "precision": 0.112,
+            "recall": 0.0715,
+            "f1_score": 0.0873,
+            "far": 0.0537,
+            "lift": 1.29,
+            "alert_rate": 0.0552
+          },
+          "totals": {
+            "n_predictions": 15680,
+            "n_events": 1357,
+            "base_rate": 0.0865
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 104,
+            "false_alarms": 791,
+            "misses": 1253,
+            "true_negatives": 13532
+          },
+          "metrics": {
+            "precision": 0.1162,
+            "recall": 0.0766,
+            "f1_score": 0.0924,
+            "far": 0.0552,
+            "lift": 1.34,
+            "alert_rate": 0.0571
+          },
+          "totals": {
+            "n_predictions": 15680,
+            "n_events": 1357,
+            "base_rate": 0.0865
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 113,
+            "false_alarms": 856,
+            "misses": 1244,
+            "true_negatives": 13467
+          },
+          "metrics": {
+            "precision": 0.1166,
+            "recall": 0.0833,
+            "f1_score": 0.0972,
+            "far": 0.0598,
+            "lift": 1.35,
+            "alert_rate": 0.0618
+          },
+          "totals": {
+            "n_predictions": 15680,
+            "n_events": 1357,
+            "base_rate": 0.0865
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 146,
+            "false_alarms": 990,
+            "misses": 1211,
+            "true_negatives": 13333
+          },
+          "metrics": {
+            "precision": 0.1285,
+            "recall": 0.1076,
+            "f1_score": 0.1171,
+            "far": 0.0691,
+            "lift": 1.49,
+            "alert_rate": 0.0724
+          },
+          "totals": {
+            "n_predictions": 15680,
+            "n_events": 1357,
+            "base_rate": 0.0865
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 206,
+            "false_alarms": 1246,
+            "misses": 1151,
+            "true_negatives": 13077
+          },
+          "metrics": {
+            "precision": 0.1419,
+            "recall": 0.1518,
+            "f1_score": 0.1467,
+            "far": 0.087,
+            "lift": 1.64,
+            "alert_rate": 0.0926
+          },
+          "totals": {
+            "n_predictions": 15680,
+            "n_events": 1357,
+            "base_rate": 0.0865
+          }
+        }
+      },
+      "T2_felt": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 37,
+            "false_alarms": 679,
+            "misses": 552,
+            "true_negatives": 14412
+          },
+          "metrics": {
+            "precision": 0.0517,
+            "recall": 0.0628,
+            "f1_score": 0.0567,
+            "far": 0.045,
+            "lift": 1.38,
+            "alert_rate": 0.0457
+          },
+          "totals": {
+            "n_predictions": 15680,
+            "n_events": 589,
+            "base_rate": 0.0376
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 37,
+            "false_alarms": 696,
+            "misses": 552,
+            "true_negatives": 14395
+          },
+          "metrics": {
+            "precision": 0.0505,
+            "recall": 0.0628,
+            "f1_score": 0.056,
+            "far": 0.0461,
+            "lift": 1.34,
+            "alert_rate": 0.0467
+          },
+          "totals": {
+            "n_predictions": 15680,
+            "n_events": 589,
+            "base_rate": 0.0376
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 37,
+            "false_alarms": 740,
+            "misses": 552,
+            "true_negatives": 14351
+          },
+          "metrics": {
+            "precision": 0.0476,
+            "recall": 0.0628,
+            "f1_score": 0.0542,
+            "far": 0.049,
+            "lift": 1.27,
+            "alert_rate": 0.0496
+          },
+          "totals": {
+            "n_predictions": 15680,
+            "n_events": 589,
+            "base_rate": 0.0376
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 45,
+            "false_alarms": 918,
+            "misses": 544,
+            "true_negatives": 14173
+          },
+          "metrics": {
+            "precision": 0.0467,
+            "recall": 0.0764,
+            "f1_score": 0.058,
+            "far": 0.0608,
+            "lift": 1.24,
+            "alert_rate": 0.0614
+          },
+          "totals": {
+            "n_predictions": 15680,
+            "n_events": 589,
+            "base_rate": 0.0376
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 53,
+            "false_alarms": 1182,
+            "misses": 536,
+            "true_negatives": 13909
+          },
+          "metrics": {
+            "precision": 0.0429,
+            "recall": 0.09,
+            "f1_score": 0.0581,
+            "far": 0.0783,
+            "lift": 1.14,
+            "alert_rate": 0.0788
+          },
+          "totals": {
+            "n_predictions": 15680,
+            "n_events": 589,
+            "base_rate": 0.0376
+          }
+        }
+      },
+      "T3_minor": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 6,
+            "false_alarms": 704,
+            "misses": 91,
+            "true_negatives": 14319
+          },
+          "metrics": {
+            "precision": 0.0085,
+            "recall": 0.0619,
+            "f1_score": 0.0149,
+            "far": 0.0469,
+            "lift": 1.32,
+            "alert_rate": 0.047
+          },
+          "totals": {
+            "n_predictions": 15120,
+            "n_events": 97,
+            "base_rate": 0.0064
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 6,
+            "false_alarms": 725,
+            "misses": 91,
+            "true_negatives": 14298
+          },
+          "metrics": {
+            "precision": 0.0082,
+            "recall": 0.0619,
+            "f1_score": 0.0145,
+            "far": 0.0483,
+            "lift": 1.28,
+            "alert_rate": 0.0483
+          },
+          "totals": {
+            "n_predictions": 15120,
+            "n_events": 97,
+            "base_rate": 0.0064
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 7,
+            "false_alarms": 759,
+            "misses": 90,
+            "true_negatives": 14264
+          },
+          "metrics": {
+            "precision": 0.0091,
+            "recall": 0.0722,
+            "f1_score": 0.0162,
+            "far": 0.0505,
+            "lift": 1.42,
+            "alert_rate": 0.0507
+          },
+          "totals": {
+            "n_predictions": 15120,
+            "n_events": 97,
+            "base_rate": 0.0064
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 10,
+            "false_alarms": 901,
+            "misses": 87,
+            "true_negatives": 14122
+          },
+          "metrics": {
+            "precision": 0.011,
+            "recall": 0.1031,
+            "f1_score": 0.0198,
+            "far": 0.06,
+            "lift": 1.71,
+            "alert_rate": 0.0603
+          },
+          "totals": {
+            "n_predictions": 15120,
+            "n_events": 97,
+            "base_rate": 0.0064
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 11,
+            "false_alarms": 1167,
+            "misses": 86,
+            "true_negatives": 13856
+          },
+          "metrics": {
+            "precision": 0.0093,
+            "recall": 0.1134,
+            "f1_score": 0.0173,
+            "far": 0.0777,
+            "lift": 1.46,
+            "alert_rate": 0.0779
+          },
+          "totals": {
+            "n_predictions": 15120,
+            "n_events": 97,
+            "base_rate": 0.0064
+          }
+        }
+      },
+      "T4_damage": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 4,
+            "false_alarms": 654,
+            "misses": 29,
+            "true_negatives": 14433
+          },
+          "metrics": {
+            "precision": 0.0061,
+            "recall": 0.1212,
+            "f1_score": 0.0116,
+            "far": 0.0433,
+            "lift": 2.79,
+            "alert_rate": 0.0435
+          },
+          "totals": {
+            "n_predictions": 15120,
+            "n_events": 33,
+            "base_rate": 0.0022
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 4,
+            "false_alarms": 673,
+            "misses": 29,
+            "true_negatives": 14414
+          },
+          "metrics": {
+            "precision": 0.0059,
+            "recall": 0.1212,
+            "f1_score": 0.0113,
+            "far": 0.0446,
+            "lift": 2.71,
+            "alert_rate": 0.0448
+          },
+          "totals": {
+            "n_predictions": 15120,
+            "n_events": 33,
+            "base_rate": 0.0022
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 4,
+            "false_alarms": 727,
+            "misses": 29,
+            "true_negatives": 14360
+          },
+          "metrics": {
+            "precision": 0.0055,
+            "recall": 0.1212,
+            "f1_score": 0.0105,
+            "far": 0.0482,
+            "lift": 2.51,
+            "alert_rate": 0.0483
+          },
+          "totals": {
+            "n_predictions": 15120,
+            "n_events": 33,
+            "base_rate": 0.0022
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 6,
+            "false_alarms": 871,
+            "misses": 27,
+            "true_negatives": 14216
+          },
+          "metrics": {
+            "precision": 0.0068,
+            "recall": 0.1818,
+            "f1_score": 0.0132,
+            "far": 0.0577,
+            "lift": 3.13,
+            "alert_rate": 0.058
+          },
+          "totals": {
+            "n_predictions": 15120,
+            "n_events": 33,
+            "base_rate": 0.0022
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 7,
+            "false_alarms": 1119,
+            "misses": 26,
+            "true_negatives": 13968
+          },
+          "metrics": {
+            "precision": 0.0062,
+            "recall": 0.2121,
+            "f1_score": 0.0121,
+            "far": 0.0742,
+            "lift": 2.85,
+            "alert_rate": 0.0745
+          },
+          "totals": {
+            "n_predictions": 15120,
+            "n_events": 33,
+            "base_rate": 0.0022
+          }
+        }
+      }
+    },
+    "90d": {
+      "T1_micro": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 325,
+            "false_alarms": 3795,
+            "misses": 3902,
+            "true_negatives": 41258
+          },
+          "metrics": {
+            "precision": 0.0789,
+            "recall": 0.0769,
+            "f1_score": 0.0779,
+            "far": 0.0842,
+            "lift": 0.92,
+            "alert_rate": 0.0836
+          },
+          "totals": {
+            "n_predictions": 49280,
+            "n_events": 4227,
+            "base_rate": 0.0858
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 344,
+            "false_alarms": 3902,
+            "misses": 3883,
+            "true_negatives": 41151
+          },
+          "metrics": {
+            "precision": 0.081,
+            "recall": 0.0814,
+            "f1_score": 0.0812,
+            "far": 0.0866,
+            "lift": 0.94,
+            "alert_rate": 0.0862
+          },
+          "totals": {
+            "n_predictions": 49280,
+            "n_events": 4227,
+            "base_rate": 0.0858
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 394,
+            "false_alarms": 4223,
+            "misses": 3833,
+            "true_negatives": 40830
+          },
+          "metrics": {
+            "precision": 0.0853,
+            "recall": 0.0932,
+            "f1_score": 0.0891,
+            "far": 0.0937,
+            "lift": 0.99,
+            "alert_rate": 0.0937
+          },
+          "totals": {
+            "n_predictions": 49280,
+            "n_events": 4227,
+            "base_rate": 0.0858
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 477,
+            "false_alarms": 5270,
+            "misses": 3750,
+            "true_negatives": 39783
+          },
+          "metrics": {
+            "precision": 0.083,
+            "recall": 0.1128,
+            "f1_score": 0.0956,
+            "far": 0.117,
+            "lift": 0.97,
+            "alert_rate": 0.1166
+          },
+          "totals": {
+            "n_predictions": 49280,
+            "n_events": 4227,
+            "base_rate": 0.0858
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 645,
+            "false_alarms": 6551,
+            "misses": 3582,
+            "true_negatives": 38502
+          },
+          "metrics": {
+            "precision": 0.0896,
+            "recall": 0.1526,
+            "f1_score": 0.1129,
+            "far": 0.1454,
+            "lift": 1.04,
+            "alert_rate": 0.146
+          },
+          "totals": {
+            "n_predictions": 49280,
+            "n_events": 4227,
+            "base_rate": 0.0858
+          }
+        }
+      },
+      "T2_felt": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 181,
+            "false_alarms": 4553,
+            "misses": 1747,
+            "true_negatives": 42799
+          },
+          "metrics": {
+            "precision": 0.0382,
+            "recall": 0.0939,
+            "f1_score": 0.0543,
+            "far": 0.0962,
+            "lift": 0.98,
+            "alert_rate": 0.0961
+          },
+          "totals": {
+            "n_predictions": 49280,
+            "n_events": 1928,
+            "base_rate": 0.0391
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 186,
+            "false_alarms": 4677,
+            "misses": 1742,
+            "true_negatives": 42675
+          },
+          "metrics": {
+            "precision": 0.0382,
+            "recall": 0.0965,
+            "f1_score": 0.0548,
+            "far": 0.0988,
+            "lift": 0.98,
+            "alert_rate": 0.0987
+          },
+          "totals": {
+            "n_predictions": 49280,
+            "n_events": 1928,
+            "base_rate": 0.0391
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 203,
+            "false_alarms": 4908,
+            "misses": 1725,
+            "true_negatives": 42444
+          },
+          "metrics": {
+            "precision": 0.0397,
+            "recall": 0.1053,
+            "f1_score": 0.0577,
+            "far": 0.1036,
+            "lift": 1.02,
+            "alert_rate": 0.1037
+          },
+          "totals": {
+            "n_predictions": 49280,
+            "n_events": 1928,
+            "base_rate": 0.0391
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 254,
+            "false_alarms": 5700,
+            "misses": 1674,
+            "true_negatives": 41652
+          },
+          "metrics": {
+            "precision": 0.0427,
+            "recall": 0.1317,
+            "f1_score": 0.0645,
+            "far": 0.1204,
+            "lift": 1.09,
+            "alert_rate": 0.1208
+          },
+          "totals": {
+            "n_predictions": 49280,
+            "n_events": 1928,
+            "base_rate": 0.0391
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 318,
+            "false_alarms": 7998,
+            "misses": 1610,
+            "true_negatives": 39354
+          },
+          "metrics": {
+            "precision": 0.0382,
+            "recall": 0.1649,
+            "f1_score": 0.0621,
+            "far": 0.1689,
+            "lift": 0.98,
+            "alert_rate": 0.1688
+          },
+          "totals": {
+            "n_predictions": 49280,
+            "n_events": 1928,
+            "base_rate": 0.0391
+          }
+        }
+      },
+      "T3_minor": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 28,
+            "false_alarms": 3861,
+            "misses": 234,
+            "true_negatives": 44597
+          },
+          "metrics": {
+            "precision": 0.0072,
+            "recall": 0.1069,
+            "f1_score": 0.0135,
+            "far": 0.0797,
+            "lift": 1.34,
+            "alert_rate": 0.0798
+          },
+          "totals": {
+            "n_predictions": 48720,
+            "n_events": 262,
+            "base_rate": 0.0054
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 29,
+            "false_alarms": 4059,
+            "misses": 233,
+            "true_negatives": 44399
+          },
+          "metrics": {
+            "precision": 0.0071,
+            "recall": 0.1107,
+            "f1_score": 0.0133,
+            "far": 0.0838,
+            "lift": 1.32,
+            "alert_rate": 0.0839
+          },
+          "totals": {
+            "n_predictions": 48720,
+            "n_events": 262,
+            "base_rate": 0.0054
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 31,
+            "false_alarms": 4330,
+            "misses": 231,
+            "true_negatives": 44128
+          },
+          "metrics": {
+            "precision": 0.0071,
+            "recall": 0.1183,
+            "f1_score": 0.0134,
+            "far": 0.0894,
+            "lift": 1.32,
+            "alert_rate": 0.0895
+          },
+          "totals": {
+            "n_predictions": 48720,
+            "n_events": 262,
+            "base_rate": 0.0054
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 39,
+            "false_alarms": 5355,
+            "misses": 223,
+            "true_negatives": 43103
+          },
+          "metrics": {
+            "precision": 0.0072,
+            "recall": 0.1489,
+            "f1_score": 0.0138,
+            "far": 0.1105,
+            "lift": 1.34,
+            "alert_rate": 0.1107
+          },
+          "totals": {
+            "n_predictions": 48720,
+            "n_events": 262,
+            "base_rate": 0.0054
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 51,
+            "false_alarms": 7312,
+            "misses": 211,
+            "true_negatives": 41146
+          },
+          "metrics": {
+            "precision": 0.0069,
+            "recall": 0.1947,
+            "f1_score": 0.0134,
+            "far": 0.1509,
+            "lift": 1.29,
+            "alert_rate": 0.1511
+          },
+          "totals": {
+            "n_predictions": 48720,
+            "n_events": 262,
+            "base_rate": 0.0054
+          }
+        }
+      },
+      "T4_damage": {
+        "0.5pct": {
+          "confusion_matrix": {
+            "hits": 19,
+            "false_alarms": 3939,
+            "misses": 81,
+            "true_negatives": 44681
+          },
+          "metrics": {
+            "precision": 0.0048,
+            "recall": 0.19,
+            "f1_score": 0.0094,
+            "far": 0.081,
+            "lift": 2.34,
+            "alert_rate": 0.0812
+          },
+          "totals": {
+            "n_predictions": 48720,
+            "n_events": 100,
+            "base_rate": 0.0021
+          }
+        },
+        "1.0pct": {
+          "confusion_matrix": {
+            "hits": 19,
+            "false_alarms": 4208,
+            "misses": 81,
+            "true_negatives": 44412
+          },
+          "metrics": {
+            "precision": 0.0045,
+            "recall": 0.19,
+            "f1_score": 0.0088,
+            "far": 0.0865,
+            "lift": 2.19,
+            "alert_rate": 0.0868
+          },
+          "totals": {
+            "n_predictions": 48720,
+            "n_events": 100,
+            "base_rate": 0.0021
+          }
+        },
+        "2.0pct": {
+          "confusion_matrix": {
+            "hits": 19,
+            "false_alarms": 4476,
+            "misses": 81,
+            "true_negatives": 44144
+          },
+          "metrics": {
+            "precision": 0.0042,
+            "recall": 0.19,
+            "f1_score": 0.0083,
+            "far": 0.0921,
+            "lift": 2.06,
+            "alert_rate": 0.0923
+          },
+          "totals": {
+            "n_predictions": 48720,
+            "n_events": 100,
+            "base_rate": 0.0021
+          }
+        },
+        "5.0pct": {
+          "confusion_matrix": {
+            "hits": 22,
+            "false_alarms": 5590,
+            "misses": 78,
+            "true_negatives": 43030
+          },
+          "metrics": {
+            "precision": 0.0039,
+            "recall": 0.22,
+            "f1_score": 0.0077,
+            "far": 0.115,
+            "lift": 1.91,
+            "alert_rate": 0.1152
+          },
+          "totals": {
+            "n_predictions": 48720,
+            "n_events": 100,
+            "base_rate": 0.0021
+          }
+        },
+        "10.0pct": {
+          "confusion_matrix": {
+            "hits": 29,
+            "false_alarms": 7328,
+            "misses": 71,
+            "true_negatives": 41292
+          },
+          "metrics": {
+            "precision": 0.0039,
+            "recall": 0.29,
+            "f1_score": 0.0078,
+            "far": 0.1507,
+            "lift": 1.92,
+            "alert_rate": 0.151
+          },
+          "totals": {
+            "n_predictions": 48720,
+            "n_events": 100,
+            "base_rate": 0.0021
+          }
+        }
+      }
+    }
+  }
+}
